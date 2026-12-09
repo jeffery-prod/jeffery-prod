@@ -12,13 +12,15 @@ Role ........ Software engineer
 Location .... NYC Metro
 Time zone ... Eastern (ET)
 
-Stack ....... Java, Spring Boot, TypeScript, Python
-System ...... Windows, macOS, Linux
-Shell ....... PowerShell, Git Bash
+Stack ....... Java, Python, TypeScript,
+              Rust
+System ...... macOS, Linux, Windows
+Shell ....... zsh, PowerShell, Git Bash
+Tools ....... Ghostty, Obsidian, Plane
 
-Working on: generative art, AI tooling,
-stock & finance programs, motion graphics,
-and messing around with a Raspberry Pi Pico.
+Interests: AI automation, homelabbing,
+finance programs, motion graphics,
+and microcontroller projects.
 ```
 
 </td>
